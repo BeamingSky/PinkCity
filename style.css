@@ -15,7 +15,32 @@
 }
 html {
   scroll-behavior: smooth;
+  scrollbar-width: thin;
+  scrollbar-color: #d9b56b #071a38;
 }
+
+/* Scrollbar width */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+/* Scrollbar track */
+::-webkit-scrollbar-track {
+  background: #071a38;
+}
+
+/* Scrollbar thumb */
+::-webkit-scrollbar-thumb {
+  background: #d9b56b;
+  border-radius: 10px;
+  border: 2px solid #071a38;
+}
+
+/* Hover effect */
+::-webkit-scrollbar-thumb:hover {
+  background: #f0d89e;
+}
+
 body {
   margin: 0;
   font-family:
@@ -135,13 +160,13 @@ header {
       rgba(5, 19, 42, 0.84) 48%,
       rgba(5, 19, 42, 0.26) 100%
     ),
-    url("./images/sd.png")
-      center/cover;
+    url("./images/sd.png") center/cover;
   color: #fff;
-  min-height: 610px;
+  min-height: 640px;
   display: flex;
   align-items: center;
   position: relative;
+  text-align: center;
 }
 .hero:after {
   content: "";
@@ -153,8 +178,11 @@ header {
 .hero-content {
   position: relative;
   z-index: 1;
+  width: 100%;
   max-width: 950px;
-  padding: 90px 0;
+  margin: 0 auto;
+  padding: 63px 20px;
+  text-align: center;
 }
 .eyebrow {
   color: var(--gold2);
